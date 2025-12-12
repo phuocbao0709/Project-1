@@ -1,0 +1,342 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Satoshi-Black;
+  font-size: 16px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+.signup {
+  background-color: #000;
+  color: #f0f0f0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  width: 100%;
+  height: 38px;
+}
+
+#a-signup {
+  color: #f0f0f0;
+  text-decoration: underline;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  height: 48px;
+  padding: 13px 40px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.logo {
+  width: 160px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-family: "FSP DEMO - Integral CF Heavy";
+}
+
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sub-nav-menu {
+  display: flex;
+  width: 321px;
+  height: 22px;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  padding-top: 13px 40px;
+  gap: 10px;
+}
+
+li {
+  list-style-type: none;
+  padding: 13px;
+  background-color: #fff;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+li:hover {
+  background-color: orange;
+}
+
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+input {
+  width: 577px;
+  height: 48px;
+  border-radius: 20px;
+  border: none;
+  background-color: #f0f0f0;
+  padding-left: 20px;
+}
+
+.cart {
+  width: 62px;
+  height: 24px;
+  margin-right: 10px;
+  display: flex;
+  gap: 20px;
+}
+
+.img-container-1 {
+  width: 100%;
+}
+
+.container-1 {
+  position: relative;
+}
+
+.content {
+  position: absolute;
+  bottom: 70%;
+  left: 100px;
+  width: 577px;
+  height: 173px;
+}
+
+.desc-content {
+  position: absolute;
+  bottom: 30%;
+  left: 100px;
+  display: flex;
+  gap: 20px;
+}
+
+.text-desc {
+  font-size: 16px;
+}
+
+.text-content {
+  font-size: 64px;
+  font-family: "FSP DEMO - Integral CF Heavy";
+}
+
+@media screen and (max-width: 931px) {
+  .text-content {
+    font-size: 32px;
+  }
+}
+
+.sub-text-content {
+  padding: 32px 0;
+  color: gray;
+}
+
+.btn-content {
+  width: 210px;
+  height: 52px;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  border-radius: 62px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-content:hover {
+  background-color: orange;
+}
+
+.name-brand {
+  background-color: #000;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  height: 122px;
+  gap: 106px;
+  margin-top: -5px;
+}
+
+.collection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 1500px;
+  height: 408px;
+  margin: 0 auto;
+}
+
+.title-product {
+  font-style: bold;
+  font-size: 48px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  /* align-items: center; */
+  margin: 72px 519px 55px 518px;
+  font-family: "FSP DEMO - Integral CF Heavy";
+}
+
+.item {
+  width: 100%;
+  height: fit-content;
+  border-radius: 20px;
+  /* background-color: #333; */
+}
+
+.title-avatar > h3 {
+  font-size: 20px;
+}
+span {
+  font-size: 24px;
+  text-decoration: line-through;
+  color: #333;
+  opacity: 40%;
+}
+.title-avatar > p {
+  font-size: 24px;
+}
+
+.btn-col {
+  margin: 0 auto;
+  width: 218px;
+  height: 52px;
+  border-radius: 62px;
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.btn-col:hover {
+  background-color: orange;
+}
+
+.line {
+  width: 1500px;
+  margin: 0 auto;
+  margin-top: 64px;
+}
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-self: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.title-box {
+  text-align: center;
+  margin: 64px 0 64px 0;
+  font-family: "FSP DEMO - Integral CF Heavy";
+}
+
+.collection-1 {
+  width: 1450px;
+  padding: 5px;
+  background-color: #f8f8f8;
+  height: fit-content;
+  border-radius: 20px;
+  margin: 0 auto;
+  margin-top: 64px;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1450px;
+  height: 180px;
+  background-color: #000;
+  margin: 0 auto;
+  border-radius: 20px;
+  padding: 43px;
+  margin-top: 64px;
+}
+.title-form-content {
+  color: #fff;
+  font-size: 40px;
+  font-family: "FSP DEMO - Integral CF Heavy";
+}
+
+.form-email {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 100px;
+  gap: 20px;
+}
+
+.email {
+  width: 349px;
+  height: 48px;
+  border: none;
+}
+
+.btn-email {
+  width: 349px;
+  height: 48px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.btn-email:hover {
+  background-color: orange;
+}
+
+.footer-content-1 {
+  width: 248px;
+  height: 177px;
+}
+
+.footer {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center;
+  padding: 64px;
+  width: 1450px;
+  margin: 0 auto;
+}
+
+.text-h2 {
+  margin-bottom: 12px;
+  margin-left: 11px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.footer-info {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 1450px;
+  margin: 0 auto;
+}
+
+.sub-text-content-footer {
+  padding: 32px 0;
+  color: gray;
+  display: flex;
+  flex-grow: 1;
+}
